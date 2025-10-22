@@ -1,1 +1,1 @@
-# munox-script2
+loadstring("local p=game:GetService('Players').LocalPlayer;local w=workspace;local r=game:GetService('ReplicatedStorage');local u=game:GetService('UserInputService');local rs=game:GetService('RunService');local a={[12345678]=true};local re=r:FindFirstChild('RemoteEvents')or(function()local f=Instance.new('Folder');f.Name='RemoteEvents';f.Parent=r;return f end)();local function e(n)local ev=re:FindFirstCh
